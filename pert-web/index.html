@@ -6,6 +6,10 @@
 <title>PERT Project Analysis Tool</title>
 <link rel="icon" href="icons/icon48.png">
 <link rel="stylesheet" href="css/styles.css">
+  .wm{position:fixed;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;pointer-events:none;z-index:50;transform:rotate(-28deg);color:#0B1F33;opacity:.07;user-select:none;text-align:center}
+.wm b{font-size:clamp(40px,8vw,110px);letter-spacing:.08em;line-height:1.05;font-weight:800}
+.wm i{font-size:clamp(18px,3.2vw,44px);font-style:italic;font-weight:500;margin-top:6px}
+@media print{.wm{opacity:.09;-webkit-print-color-adjust:exact;print-color-adjust:exact}}
 </head>
 <body>
 <aside class="side">
@@ -41,6 +45,7 @@
     <section id="v-report" class="view"></section>
   </main>
 </div>
+  <div class="wm" aria-hidden="true"><b>NEXUS INDUSTRIES</b><i>Nabil Alfahmi Labib Aset</i></div>
 <script src="js/stats.js"></script>
 <script src="js/validation.js"></script>
 <script src="js/engine.js"></script>
